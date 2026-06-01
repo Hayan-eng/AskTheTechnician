@@ -2,6 +2,8 @@
 
 # dependencies
 node_modules/
+package-lock.json
+yarn.lock
 
 # Expo
 .expo/
@@ -31,6 +33,8 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.local
 .env*.local
 
 # typescript
@@ -39,3 +43,20 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+
+# AI assistant instructions (personal, not for sharing)
+AGENTS.md
+CLAUDE.md
+.cursor/
+.cursorrules
